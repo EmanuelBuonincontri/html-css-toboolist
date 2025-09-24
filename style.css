@@ -1,0 +1,50 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: white;
+    padding: 5px;
+}
+body {
+    font-family: sans-serif;
+    background-color: grey; 
+}
+main {
+   padding: 15px;
+}
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+#logo-img {
+    height: 50px;
+    vertical-align: middle;
+}
+#logo-text {
+    font-size: 40px;
+    vertical-align: middle;
+}
+#todolist {
+    background-color: white;
+
+}
+.toolbar {
+    background-color: white;
+    margin-bottom: 5px;
+    padding: 10px 20px; 
+}
+.bottone1 {
+    background-color: rgb(101, 101, 207);
+    color: white;
+    border-radius: 7px;
+}
+.bottone2 {
+    background-color: white;
+    color: grey;
+    border-radius: 7px;
+}
+button {
+    padding: 5px 10px;
+}
